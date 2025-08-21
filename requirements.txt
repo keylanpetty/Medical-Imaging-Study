@@ -1,0 +1,31 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+jupyter
+
+# Image I/O & processing
+pydicom
+SimpleITK
+nibabel
+scikit-image
+opencv-python
+
+# Machine learning / deep learning
+torch
+torchvision
+monai
+scikit-learn
+
+# App/demo
+streamlit
+
+# Testing & dev
+pytest
+pytest-cov
+hypothesis
+black
+flake8
+
