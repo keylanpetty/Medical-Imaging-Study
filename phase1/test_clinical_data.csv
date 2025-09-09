@@ -1,0 +1,12 @@
+patient_id,age,sex,diagnosis,visit_date,lab_glucose,lab_cholesterol,outcome
+P001,45,F,Hypertension,2024-01-12,110,200,Improved
+P002,62,M,Diabetes,2024-01-20,150,230,Stable
+P003,37,F,Healthy,2024-02-02,95,170,Stable
+P004,58,M,Cardiovascular Disease,2024-02-10,130,250,Worsened
+P005,29,F,Asthma,2024-02-15,100,190,Improved
+P006,73,M,Diabetes,2024-03-01,160,240,Stable
+P007,50,F,Hypertension,2024-03-05,120,210,Improved
+P008,41,M,Healthy,2024-03-12,88,180,Stable
+P009,66,F,Cardiovascular Disease,2024-03-20,140,260,Worsened
+P010,55,M,Asthma,2024-04-01,105,195,Improved
+

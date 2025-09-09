@@ -2,7 +2,6 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-# Load dataset (pretend it's patient trial data)
 df = pd.read_csv("clinical_data.csv")
 
 # Plot age distribution

@@ -1,4 +1,3 @@
-# tests/test_clinical_loader.py
 import pandas as pd
 import numpy as np
 from src.diagnostics import validate_schema, summarize_age, plot_age_hist
